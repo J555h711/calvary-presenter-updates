@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Calvary Presenter</title>
+    <link>https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/appcast.xml</link>
+    <description>Updates for Calvary Presenter</description>
+    <language>en</language>
+    <item>
+      <title>Version 0.6</title>
+      <pubDate>Fri, 18 Dec 2026 23:39:17 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Automatic updates:</b> Calvary Presenter checks for new versions once a day and shows the release notes before installing. Use Calvary Presenter › Check for Updates… to check right away, or Settings › Updates to turn automatic checks off.</li>
+<li>Updates come from Calvary Church&#x27;s update feed on GitHub, and only updates signed with the church&#x27;s update key will install.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where the audience test pattern could draw its bottom color bars in the wrong order.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-0.6-build6.zip" length="2972126" type="application/octet-stream" sparkle:edSignature="i4ATsNHy1WsabEsXofrBZtcofCbelXbauHJPISBL+ZhrEAaRrQ0GqjLBd0kRYnlXS0YkOsbVtKcgF/xmzjFADA=="/>
+    </item>
+  </channel>
+</rss>

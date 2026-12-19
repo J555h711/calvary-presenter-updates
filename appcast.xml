@@ -6,6 +6,32 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9</title>
+      <pubDate>Sat, 19 Dec 2026 14:42:20 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Built-in Spotify player.</b> Calvary Presenter now plays Spotify itself, with no Spotify app needed on the Mac. It uses Spotify Soloist, Spotify&#x27;s own player for Apple Silicon Macs, which Calvary Presenter downloads from Spotify and keeps up to date in the background (Spotify&#x27;s builds expire every 90 days).</li>
+</ul>
+<p>  - Set it up once: paste the **Soloist API key** in **Settings › Integrations › Spotify**, then pair once from a phone (in the Spotify app, choose **Calvary Presenter (this Mac&#x27;s name)** and press play).</p>
+<p>  - **Settings › Audio › Spotify Player** shows its status, with Restart Player, Update Player and Show Log.</p>
+<p>  - **This Mac** in the Spotify controls now means the built-in player.</p>
+<ul>
+<li><b>Settings › Integrations › Spotify is only for connecting an account</b> (the church&#x27;s or your own): Client ID, sign in and out, and the Soloist API key. The <b>Play on</b> picker moved out of it; where Spotify&#x27;s sound plays is set in Routing.</li>
+<li><b>Spotify is a source in Settings › Audio › Routing</b>, next to Presentation media, Audio Bin and Announcements, the way ProPresenter routes its audio. Choose <b>Main</b> or any output (for example MacBook Pro Speakers or the sound board&#x27;s interface); Spotify follows Main&#x27;s level and mute. Choose <b>Not routed</b> to use the Mac&#x27;s own sound output. Needs macOS 14.2 or later. The first time, macOS asks to let Calvary Presenter record system audio so it can route Spotify.</li>
+<li>Replaces 1.8.1&#x27;s separate <b>Settings › Audio › Spotify</b> section and its level slider.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>None in this version.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9-build22.zip" length="5488198" type="application/octet-stream" sparkle:edSignature="pzmiu3OUGVHbQ7ZBFXDEzLFHTpnX4JQddZgMN7D8/UG2sRTMWKj8fXA62BHPPQ8PZzKkGNp6Rethvs3q/FrDAA=="/>
+    </item>
+    <item>
       <title>Version 1.8.1</title>
       <pubDate>Sat, 19 Dec 2026 13:49:23 +0000</pubDate>
       <sparkle:version>20</sparkle:version>

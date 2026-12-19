@@ -6,6 +6,52 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.6</title>
+      <pubDate>Sat, 19 Dec 2026 05:23:18 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>The Stage editor now works like ProPresenter&#x27;s.</b> Every stage object is a box with two sides:</li>
+</ul>
+<p>  - **Shape:** name, position, size, rotation and opacity; a shape (rectangle, rounded rect or ellipse); a Fill; and a Stroke. The Fill can be a color, Group Color (from the current slide, next slide or next in arrangement), the current or next slide&#x27;s image, a screen preview, or a chord chart.</p>
+<p>  - **Text:** font, bold and italic, size, Capitalization (All Caps, Title Case…), text color, Scaling (Text down, Text up…), Line Transform and alignment.</p>
+<p>  - **Chords** (MultiTracks), with a chord color and a Notation.</p>
+<p>  - **Linked Text** shows live content: Current Slide or Next Slide (Text or Notes), Group, Slide Label, Slide Count, Presentation Name, Playlist, System Clock (date, time, 24 hour), a Timer, the Stage Message or Operator Notes.</p>
+<ul>
+<li><b>Insert toolbar like ProPresenter&#x27;s.</b> Each menu adds a ready-linked box:</li>
+</ul>
+<p>  - Current Slide ▾ and Next Slide ▾: Text, Preview Image, Notes, Text + Chords.</p>
+<p>  - Screen Previews ▾, Timers ▾ (and System Clock), a Text box and Shapes ▾.</p>
+<p>  - More ▾: Chord Chart, Stage Message, Groups ▸ and Labels ▸.</p>
+<ul>
+<li>Each object on the canvas shows what it&#x27;s linked to (&quot;Text: Current Slide - Text&quot;) and placeholder content. Drag an object to move it, or drag its corner to resize it.</li>
+<li><b>New layouts from +:</b> Blank, Current + Next Text, Current Text + Notes, Current + Next Previews, Current + Timers, System Clock, <b>MultiTracks Chords + Lyrics</b> and <b>MultiTracks + Stage Message</b>. They&#x27;re built from standard objects, the same way as ProPresenter&#x27;s.</li>
+</ul>
+<p>  - In MultiTracks Chords + Lyrics, the group bars are boxes rotated 90° with a Group Color fill. Current and Next Slide are linked text with Chords on. The clock, presentation name and countdown sit on a footer.</p>
+<ul>
+<li><b>Chords sit over the words</b>, like ProPresenter, with extensions drawn small and raised (4⁶, 1^maj7/5). Notation can be Chords (G, C, Em), Numbers (1, 4, 6m), Numerals (I, IV, vi) or Do Re Mi.</li>
+<li><b>ProPresenter 6 files (.pro6), which is how MultiTracks downloads come.</b></li>
+</ul>
+<p>  - Import them from the MultiTracks window, File › Import, or by dragging the .zip or .pro6 onto a library.</p>
+<p>  - Sections keep their names and colors, and the song opens in its arrangement.</p>
+<p>  - The chords MultiTracks writes in each slide&#x27;s notes show on the stage. The file doesn&#x27;t say which word each chord falls on, so Calvary Presenter spreads them across the slide&#x27;s words. Songs with chord charts (Planning Center, ProPresenter .pro files) keep their exact positions.</p>
+<p>  - MultiTracks chords are numbers. Set the song&#x27;s key with the Key button to see chord letters.</p>
+<ul>
+<li>File › Import and dropping onto a library also accept a <b>.zip</b> of ProPresenter files.</li>
+<li>Stage layouts made in earlier versions are converted to the new objects automatically.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where MultiTracks downloads were rejected with &quot;isn&#x27;t a ProPresenter file&quot;.</li>
+<li>Fixed an issue where Reflow Song removed slide notes. Slides with notes now keep their words and notes together.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.6-build17.zip" length="5220941" type="application/octet-stream" sparkle:edSignature="6xnEhJ8W351uiKAlUIty1fNN0/Ql1y/RJGou1jxk0vDmqPYMOfZ3NOf1Usalf74lVwNyptrienUK8QZEbtZ8DA=="/>
+    </item>
+    <item>
       <title>Version 1.5.1</title>
       <pubDate>Sat, 19 Dec 2026 04:37:06 +0000</pubDate>
       <sparkle:version>16</sparkle:version>

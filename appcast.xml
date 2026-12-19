@@ -6,6 +6,26 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.8.1</title>
+      <pubDate>Sat, 19 Dec 2026 13:49:23 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Route Spotify like the rest of Calvary Presenter.</b> In <b>Settings › Audio › Spotify</b>, turn on <b>Play Spotify through Calvary Presenter</b>. The Spotify app&#x27;s sound on this Mac then plays on the device and at the level you choose there, and it follows Main (level and mute). Needs macOS 14.2 or later; the first time, macOS asks to let Calvary Presenter hear other apps.</li>
+<li><b>Play on</b> button (speaker icon) in the Audio tab&#x27;s Spotify controls: moves the music to another Spotify device, like Spotify Connect. Now playing also shows which device the music is on.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where pausing Spotify showed a &quot;Spotify: Not found&quot; error.</li>
+<li>Fixed an issue where pressing Play with <b>This Mac</b> chosen started the music on another computer signed in to the same Spotify account. This Mac now always means this Mac&#x27;s Spotify app, and Calvary Presenter says so if Spotify here isn&#x27;t on the church&#x27;s account.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.8.1-build20.zip" length="5437550" type="application/octet-stream" sparkle:edSignature="GTaGkTymb59qilPzgCfWCWXSVrgCKhW4HoXikqfengaSi4FkNfwpVRrD51Y4z9uozVq6kOCMvw1kjWGEJHYhAQ=="/>
+    </item>
+    <item>
       <title>Version 1.8</title>
       <pubDate>Sat, 19 Dec 2026 13:39:52 +0000</pubDate>
       <sparkle:version>19</sparkle:version>

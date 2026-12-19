@@ -6,6 +6,27 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.0</title>
+      <pubDate>Sat, 19 Dec 2026 02:29:44 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>The first full release of Calvary Presenter, ready for Sunday services on the church iMac.</p>
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Everything from the 0.x pre-releases, tested end to end:</b> Show view with continuous playlists, Edit view with text boxes and shapes, Reflow, Bible view (World English Bible), Planning Center import with review cards, media and audio playback, video input, Looks, Clear Groups, Macros, stage layouts, the copyright (CCLI) line, and automatic updates.</li>
+<li>Tested on a real TV: audience output, scripture slides with their reference, video input behind slides, Test Patterns, and the stage display (current slide, next slide and clock).</li>
+<li><b>Identify Screens</b> now shows each screen&#x27;s name in large type on a dark plate, with a colored border around the whole screen (blue for audience, orange for stage), and works on stage screens too.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where the Identify Screens label was too small to read from across the room and didn&#x27;t appear on stage screens.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.0-build10.zip" length="4528546" type="application/octet-stream" sparkle:edSignature="Tqwv2Aulx+0ZtMfuw5/WWL9TMa3ZLacX3qx8Re1uycyNlgzPbP9lywDjxkXhRJJcdKBuTKw+6ykaesX7uYyLDw=="/>
+    </item>
+    <item>
       <title>Version 0.9</title>
       <pubDate>Sat, 19 Dec 2026 02:03:30 +0000</pubDate>
       <sparkle:version>9</sparkle:version>

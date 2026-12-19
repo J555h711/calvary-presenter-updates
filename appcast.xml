@@ -6,6 +6,29 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.5</title>
+      <pubDate>Sat, 19 Dec 2026 17:25:58 +0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.9.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Audio routing like ProPresenter&#x27;s</b> (Settings › Audio):</li>
+</ul>
+<p>  - **Channel Count:** how many ProPresenter channels there are.</p>
+<p>  - **Main › Routing…:** a grid of ProPresenter channels → the Main device&#x27;s channels. Click a square to send a ProPresenter channel to that output. Each ProPresenter channel has **M** (mute), **S** (solo) and **T** (test tone); each output has **M** and **T**. **Mapping…** has Default, Channels 1–2 to Every Pair, Channel 1 to Every Output, and Clear.</p>
+<p>  - **Main › Delay:** delays everything on Main (0–2000 ms), for lining sound up with the screens.</p>
+<p>  - **Inspector › Device:** where previews play (Listen On Main, or headphones / a cue output). In the Audio tab, click the headphones next to a track (or right-click › Preview in Inspector) to cue it without touching Main.</p>
+<p>  - Presentation videos, announcement videos, the Audio Bin and Spotify all go through Main&#x27;s grid and Delay when they&#x27;re routed to Main. Sources routed to their own device play there directly, as before.</p>
+<h3>Bug fixes</h3>
+<ul>
+<li>None in this version.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.5-build27.zip" length="5608603" type="application/octet-stream" sparkle:edSignature="qg+lhvPUWNqi+794YpSjR0birLgj6VaXs7nJrZJfokc05rx8q1RVaA/D7W8On446jZkVqKwBO8fuNrA/zrYfBg=="/>
+    </item>
+    <item>
       <title>Version 1.9.4</title>
       <pubDate>Sat, 19 Dec 2026 15:21:59 +0000</pubDate>
       <sparkle:version>26</sparkle:version>

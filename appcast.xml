@@ -6,6 +6,31 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.2</title>
+      <pubDate>Sat, 19 Dec 2026 03:34:00 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>NDI output:</b> any audience or stage screen can now also go out over the network as an NDI source, for the nursery, the kids room, or an iPad multiviewer. In Screen Configuration, turn on <b>Send over NDI</b> for the screen and click Apply to Outputs. The NDI picture is the screen&#x27;s full output at 1920 × 1080, 30 frames per second, including video input, videos and slides.</li>
+</ul>
+<p>  - A screen with no connected display goes out over NDI only, and nothing opens on the Mac.</p>
+<p>  - Each source gets a name (for example &quot;Calvary Presenter - Nursery&quot;) that receivers list.</p>
+<p>  - Screen Configuration shows whether the screen is sending and how many receivers are watching.</p>
+<p>  - NDI needs NDI Tools (free from ndi.video) on the same Mac. The first time NDI is turned on, macOS asks for Screen Recording and local network access.</p>
+<ul>
+<li>To send only the camera to the nursery, give its screen a look that shows Video Input and hides the slide layers.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>None in this version.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.2-build12.zip" length="4725948" type="application/octet-stream" sparkle:edSignature="wgsJnjGSywBZabnC90411HHbNkBxIRmNd0u6ztw1wA8FW4UWgsClvR01uNXmPmSZXs8vL2qDHjC8jXj6CB9EBA=="/>
+    </item>
+    <item>
       <title>Version 1.1</title>
       <pubDate>Sat, 19 Dec 2026 03:12:26 +0000</pubDate>
       <sparkle:version>11</sparkle:version>

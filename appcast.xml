@@ -6,6 +6,26 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.6</title>
+      <pubDate>Sat, 19 Dec 2026 17:32:31 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.9.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Macro collections, like ProPresenter.</b> Click the collection name at the top of the Macros tab for the <b>Macro Collections</b> list: <b>Default Collection</b> (every macro) and your own, with <b>+</b> to make one. Right-click a collection to rename or delete it. Right-click a macro for <b>Add To ▸</b>, <b>Move To ▸</b> (both with <b>New Collection…</b>) and, inside a collection, <b>Remove from Collection</b>.</li>
+<li><b>Reflow › Insert Slide Break</b> (⌘↩) splits the slide at the cursor, like ProPresenter&#x27;s Reflow Editor.</li>
+<li>The Routing… grid&#x27;s squares are blue, like ProPresenter&#x27;s.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where the built-in Spotify player filled Calvary Presenter&#x27;s log with detailed messages.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.6-build28.zip" length="5649976" type="application/octet-stream" sparkle:edSignature="SpytUYgHCJGwumDa8rmjd3se+3gmcRULSiMieGRwXXu7ciNg7+RpuoIsZmyOdF9lKBPmpHloKgMC0/tesQi2CA=="/>
+    </item>
+    <item>
       <title>Version 1.9.5</title>
       <pubDate>Sat, 19 Dec 2026 17:25:58 +0000</pubDate>
       <sparkle:version>27</sparkle:version>

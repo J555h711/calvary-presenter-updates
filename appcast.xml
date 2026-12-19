@@ -6,6 +6,25 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.4</title>
+      <pubDate>Sat, 19 Dec 2026 15:21:59 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.9.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Right-click a macro to edit it, like ProPresenter.</b> In the Macros tab (and the Macros window), right-click a macro for <b>Rename</b>, <b>Change Color</b>, <b>Change Icon</b>, <b>Trigger on Startup</b>, <b>Add Action ▸</b>, <b>Add Media Action ▸</b>, an <b>Edit Action ▸</b> submenu for each of its actions (its choices with the current one checked, <b>Remove Action</b>, and a shortcut to the matching editor, such as <b>Open Audience Looks…</b>), <b>Remove Actions ▸</b>, <b>Cut</b>, <b>Copy</b>, <b>Paste</b>, <b>Duplicate</b> and <b>Delete</b>.</li>
+<li>Macros can show an icon instead of [M] (<b>Change Icon</b>).</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where right-clicking a macro in the Macros tab did nothing.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.4-build26.zip" length="5540180" type="application/octet-stream" sparkle:edSignature="g7vIl+JiO8pjfvi68zC4fwUx0BaLhbMSgiwM4hFB+wdYJ5wM2ErPwIQi0cG0L097FXGTMfEeNFXWy0DPyjgFCw=="/>
+    </item>
+    <item>
       <title>Version 1.9.3</title>
       <pubDate>Sat, 19 Dec 2026 15:16:58 +0000</pubDate>
       <sparkle:version>25</sparkle:version>

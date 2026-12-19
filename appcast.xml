@@ -6,6 +6,45 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.3</title>
+      <pubDate>Sat, 19 Dec 2026 04:05:24 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Live is now Capture, like ProPresenter:</b> click Live for <b>Start Capture</b> and <b>Capture Settings…</b>.</li>
+</ul>
+<p>  - Capture Settings: choose the Source screen, Save To folder (Movies, Desktop, Documents or any folder), Codec (H.264, H.265, H.265 with Alpha, ProRes 422, ProRes 4444) and Encoding (1080p30 at 20 or 10 Mbps, 1080p60, 720p30).</p>
+<p>  - While recording, Live turns into a green timer. Its menu shows Status, the file name, dropped frames, the bitrate, and Stop Capture.</p>
+<p>  - Recordings are written at a steady frame rate and open in Finder when you stop. Quitting during a capture finishes the file first.</p>
+<p>  - For lower thirds over sermon video, record a screen with Alpha Key turned on using an alpha codec (H.265 with Alpha or ProRes 4444). The background stays see-through.</p>
+<p>  - Audio isn&#x27;t recorded yet (video only).</p>
+<ul>
+<li><b>Video input</b> moved to Screens › Video Input (⌘3) and a Video Inputs list in the media bin.</li>
+<li><b>Slide actions:</b> a slide can now hold several macros and actions. Right-click a slide › <b>Add Action…</b> for any action (Clear, Look, Stage layout, Timer, Message, Props, Audio, Media, Video Input, Macro), or Add Macro. Remove Action takes one off. They run in order each time the slide goes live.</li>
+<li>Slide badges, the macro list and the macro editor use ProPresenter&#x27;s action icons: glasses and mustache for a look, a podium figure for stage, the clear group&#x27;s own icon for a clear, waveform/music for audio, a camera for video input, and the colored [M] square for macros. The Looks toolbar button uses the glasses and mustache too.</li>
+<li><b>Presentation headers match ProPresenter:</b></li>
+</ul>
+<p>  - Same icons and order: the library presentation, Key, Slide Show (go-to-next timer, blue with its time when on), Notes, Arrangements, the destination target, and the presentation&#x27;s default transition.</p>
+<p>  - The title shows the arrangement in use, e.g. &quot;Yes I Will - [ Full ]&quot;.</p>
+<p>  - &quot;Go to Next Item When Finished&quot; is now in the Slide Show menu.</p>
+<ul>
+<li><b>Per-presentation transition:</b> the orange › button in a presentation&#x27;s header gives it its own slide transition (Cut, Dissolve, Push or Zoom). It stays gray while the presentation uses the default.</li>
+<li>Text-only slides show a checkerboard background in the slide grid, like ProPresenter, so you can see the slide has no background of its own.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where the Live button turned video input on instead of opening capture.</li>
+<li>Fixed an issue where the Audience and Stage buttons showed a red ring while on; they now show a filled green dot when on and a hollow red ring when off.</li>
+<li>Fixed an issue where the Clear All button next to the preview was much larger than ProPresenter&#x27;s.</li>
+<li>Fixed an issue where slide macro badges appeared on the right side of the slide instead of next to the hot-key letter on the left.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.3-build13.zip" length="4844578" type="application/octet-stream" sparkle:edSignature="Jd1sOnboNJWUEWBt3ywQFb0Q8dWUdN3BJpX/7r1KfOpOi1hgMCReKUoPcwXLQ+lRHGvhsAFUVihOPyOzRpBEAg=="/>
+    </item>
+    <item>
       <title>Version 1.2</title>
       <pubDate>Sat, 19 Dec 2026 03:34:00 +0000</pubDate>
       <sparkle:version>12</sparkle:version>

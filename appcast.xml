@@ -6,6 +6,32 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 0.9</title>
+      <pubDate>Sat, 19 Dec 2026 02:03:30 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Settings › Inputs</b> has a Preview section: turn video input on, see its status (&quot;On — MacBook Pro Camera&quot;) and a small live picture, without putting it on the audience screens.</li>
+<li>When video input is on but can&#x27;t show a picture, a red note under the slides says why (waiting for camera access, access turned off, no camera found, or the camera is busy in another app).</li>
+<li>Calvary Presenter is now signed with an Apple Development certificate, so macOS recognizes each update as the same app and keeps its camera permission. After installing this update, macOS asks for camera access one last time.</li>
+<li><b>Planning Center:</b> click an item marked Review to jump to its card (the card is outlined in blue). Once the service is built, the help box under the cards shrinks to make more room for them.</li>
+<li>Song cards warn you when Planning Center&#x27;s lyrics contained web-page code, so you know to check Preview.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where video input stayed black after clicking Allow on the camera permission prompt.</li>
+<li>Fixed an issue where the preview and audience screens could stay black when the camera started a moment after video input was turned on.</li>
+<li>Fixed an issue where the camera kept running after video input was turned off.</li>
+<li>Fixed an issue where lyrics pasted into Planning Center from a website could bring web-page code (HTML and CSS) onto song slides.</li>
+<li>Fixed an issue where a song chart&#x27;s title and &quot;Key of:&quot; line became the first slide of an imported song.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-0.9-build9.zip" length="4523528" type="application/octet-stream" sparkle:edSignature="1Kfv0Yd3lNVS3Z6VqPdYcWcRPn1XC+bCbsEv/q9A3ibThQfmM4s51YXDxS/5slSMa5N6eONH9MYzZP8GVbXJBA=="/>
+    </item>
+    <item>
       <title>Version 0.8</title>
       <pubDate>Sat, 19 Dec 2026 00:20:30 +0000</pubDate>
       <sparkle:version>8</sparkle:version>

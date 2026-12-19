@@ -6,6 +6,24 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.1</title>
+      <pubDate>Sat, 19 Dec 2026 15:00:37 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li>The Audio, Stage and Macros tab icons now look like ProPresenter&#x27;s: two beamed notes (♫), the figure at a podium, and [M] in thin brackets.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where the built-in Spotify player kept saying &quot;Pair once from a phone&quot; after it had been paired. Calvary Presenter now reconnects to the player if its connection drops, and also treats the player as paired once Spotify lists it among the account&#x27;s devices.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.1-build23.zip" length="5496567" type="application/octet-stream" sparkle:edSignature="KO6r4g2BTEr/dsWJYkeccudOfdjl+sTi+e8+lvmzx9O2Mf615bIcAVZHLngPW8tzHLZBf+C/6TqXbHSKa/4iDw=="/>
+    </item>
+    <item>
       <title>Version 1.9</title>
       <pubDate>Sat, 19 Dec 2026 14:42:20 +0000</pubDate>
       <sparkle:version>22</sparkle:version>

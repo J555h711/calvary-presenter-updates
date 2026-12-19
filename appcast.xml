@@ -6,6 +6,26 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.8</title>
+      <pubDate>Sat, 19 Dec 2026 21:00:44 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.9.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Macro Clear actions match ProPresenter.</b> Add Action › Clear now has <b>Clear Group</b> (each clear group, plus <b>Configure Clear Groups…</b>) and the single layers: <b>Audio</b>, <b>Media</b>, <b>Video Input</b>, <b>Props</b>, <b>Slide</b>, <b>Messages</b> and <b>Announcement</b>. The same choices appear under Edit Action, in the Macros window and on slides, with icons like ProPresenter&#x27;s.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where the macro Clear action only offered Clear All.</li>
+<li>Fixed an issue where Calvary Presenter checked Spotify so often (every 3 seconds, all day) that Spotify started refusing requests (&quot;Too many requests&quot;). It now checks every 3 seconds only while music is playing, every 15 seconds otherwise, and waits when Spotify asks it to.</li>
+<li>Fixed an issue where icons didn&#x27;t show in Calvary Presenter&#x27;s menus on macOS 27.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.8-build30.zip" length="5822826" type="application/octet-stream" sparkle:edSignature="uOVCueEHcvflH/kRctSwFpsEFkjO0jhbWu3EeWm6/9u7G8dXJkg9yXnS/wP0Gw6ybz1eu1vlgbA7W7g8N1EbAA=="/>
+    </item>
+    <item>
       <title>Version 1.9.7</title>
       <pubDate>Sat, 19 Dec 2026 17:50:46 +0000</pubDate>
       <sparkle:version>29</sparkle:version>

@@ -6,6 +6,25 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.3</title>
+      <pubDate>Sat, 19 Dec 2026 15:16:58 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li>The audio transport (♫ above the tabs) now shows the Spotify song that&#x27;s playing, with its time and progress. Its play/pause, −15, +15, −30 and progress bar control Spotify too, whenever the Audio Bin isn&#x27;t playing.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where clicking a song in Audio tab › Spotify didn&#x27;t play it. One click now plays the playlist from that song.</li>
+<li>Fixed an issue where Play brought back whatever Spotify last played instead of the playlist chosen in the Audio tab. Play now starts the chosen playlist, or resumes it if it&#x27;s what was paused.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.3-build25.zip" length="5507422" type="application/octet-stream" sparkle:edSignature="P8H5/WI0hBGyNpmVR2U8qtMCLNcL3oiwtY3Djqm8hnx+Zg6YOVutxjEo1og8CTnxO/TyxyZW4E+Lx68TjcLPCw=="/>
+    </item>
+    <item>
       <title>Version 1.9.2</title>
       <pubDate>Sat, 19 Dec 2026 15:13:13 +0000</pubDate>
       <sparkle:version>24</sparkle:version>

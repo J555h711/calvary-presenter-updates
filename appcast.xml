@@ -6,6 +6,32 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.8</title>
+      <pubDate>Sat, 19 Dec 2026 13:39:52 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Spotify.</b> Play the church&#x27;s Spotify playlists from Calvary Presenter.</li>
+</ul>
+<p>  - **Settings › Integrations › Spotify:** sign in once with the church&#x27;s Premium account. The Client ID is already filled in. **Play on** picks the Spotify device; by default it&#x27;s the Spotify app on this Mac, which opens by itself if it isn&#x27;t running.</p>
+<p>  - **Audio tab › Spotify:** your playlists and their tracks. Double-click a track to play the playlist from there. Now playing shows progress, with shuffle, back, play/pause, next, volume and **Fade Out** (lowers the volume over 4 seconds, pauses, then puts the volume back for next time). The Audio tab now switches between **Audio Bin** and **Spotify** at the top.</p>
+<p>  - **Macro actions:** Spotify › Play Playlist ▸, Pause, Resume, Next Track and Fade Out. Add them to a macro or right to a slide, for example to start the walk-in playlist before service and fade it out on the welcome slide.</p>
+<ul>
+<li>Spotify&#x27;s sound comes from the Spotify app, so it follows the Spotify app&#x27;s output (or macOS&#x27;s), not Settings › Audio. It isn&#x27;t part of NDI outputs or Live › Capture recordings.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where Calvary Presenter kept using processor time after the Audio Bin stopped playing.</li>
+<li>Fixed an issue where Spotify showed a &quot;Spotify: Not found&quot; error when playing or resuming after the Spotify app had been paused for a while.</li>
+<li>Fixed an issue where a Spotify Premium account was labeled &quot;(not Premium)&quot; in Settings › Integrations.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.8-build19.zip" length="5403686" type="application/octet-stream" sparkle:edSignature="BGdhG8QzuHbAkkyn0S/xHIvQMzBUJE/HC4yHzWn2n4LScBk2kDhJtVL6y9BIV8bFBgAIsHObyjqiBVTz5r8KDA=="/>
+    </item>
+    <item>
       <title>Version 1.7</title>
       <pubDate>Sat, 19 Dec 2026 05:52:57 +0000</pubDate>
       <sparkle:version>18</sparkle:version>

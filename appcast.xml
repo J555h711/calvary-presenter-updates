@@ -6,6 +6,30 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 0.7</title>
+      <pubDate>Sat, 19 Dec 2026 00:17:25 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Bible view.</b> Click Bible in the toolbar, type a reference (John 3:16-18, Ps 23, Rom 8:28, 31-39, 1 Cor 13) or pick a book, chapter and verses (shift-click for a range), and the passage is laid out as slides. Click a slide to put it on screen; arrow keys and Space move through the passage, and Esc clears it.</li>
+<li>Includes the <b>World English Bible (WEB)</b>, a public-domain modern English translation, so no internet connection or license is needed.</li>
+<li>Choose 1–4 verses per slide, turn verse numbers on or off, and show the reference on every slide, the first slide, the last slide, or not at all. Long verses split across slides at a sentence or comma, and a new slide starts wherever the passage skips verses.</li>
+<li><b>Save</b> keeps the passage in a new Scripture library; <b>Add to Playlist</b> puts it in the selected playlist. Scripture uses its own Scripture theme (sentence case, regular weight), which you can change in Edit like any other theme.</li>
+<li><b>Text boxes and shapes in Edit.</b> Text box and Shape (Rectangle, Rounded Rectangle, Ellipse, Lower Third Bar) are now available in the Edit toolbar. Drag to move (it snaps to the center of the screen), drag a corner to resize, double-click to type, arrow keys to nudge, Delete to remove.</li>
+<li>When a text box or shape is selected, the Text, Shape and Arrange tabs edit it: font, size, color and alignment; fill color and opacity, outline and corner radius; exact position and size, Center, Full Width, Full Screen, Behind slide text, Bring to Front / Send to Back, Duplicate and Copy to All Slides. The Slide tab lists every object on the slide.</li>
+<li>Text boxes and shapes show on audience screens, announcements and slide thumbnails.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where the arrow keys did nothing when the slide on screen came from a presentation that wasn&#x27;t in the current playlist.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-0.7-build7.zip" length="4470852" type="application/octet-stream" sparkle:edSignature="ZELzIVQF9ixuOLa6s3AjmFtYeFvT85F7ecTUs3mYhGeOfJ7ed1s2SqR2HF8zqAHj1kkC87H5TIKBNTbtUSNGCQ=="/>
+    </item>
+    <item>
       <title>Version 0.6</title>
       <pubDate>Fri, 18 Dec 2026 23:39:17 +0000</pubDate>
       <sparkle:version>6</sparkle:version>

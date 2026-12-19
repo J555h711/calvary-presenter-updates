@@ -6,6 +6,24 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 0.8</title>
+      <pubDate>Sat, 19 Dec 2026 00:20:30 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li>Putting a passage on screen from Bible view no longer adds it to the Scripture library. Only Save and Add to Playlist keep a passage, so the library holds just the passages you chose to keep. A passage that&#x27;s already saved still goes live from its saved copy.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where every Bible passage put on screen was saved to the Scripture library and showed up in Search.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-0.8-build8.zip" length="4472899" type="application/octet-stream" sparkle:edSignature="JGR12lOpJsGFrKfy7tLXPKWE/e/cFA4thZu/htpuOhS6SbDeEPKC/98KeVDEFgb+bMKT/zqBimC/TwDo9H2CBQ=="/>
+    </item>
+    <item>
       <title>Version 0.7</title>
       <pubDate>Sat, 19 Dec 2026 00:17:25 +0000</pubDate>
       <sparkle:version>7</sparkle:version>

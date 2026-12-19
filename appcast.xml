@@ -6,6 +6,38 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.4</title>
+      <pubDate>Sat, 19 Dec 2026 04:19:11 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Import from MultiTracks (no Planning Center needed):</b> File › Import from MultiTracks… opens MultiTracks.com inside Calvary Presenter. Sign in, find the song, and export it as a ProPresenter file. Calvary Presenter imports the download straight away and asks which library to save it to.</li>
+<li><b>ProPresenter song files keep their chords, key and arrangements:</b></li>
+</ul>
+<p>  - Importing a .pro or .probundle song (from MultiTracks or ProPresenter) now brings in its chords, its key and its arrangements.</p>
+<p>  - It&#x27;s saved as a song, so it gets the Key button and the arrangement editor.</p>
+<ul>
+<li><b>Auto-Reflow for songs (Settings › Songs):</b></li>
+</ul>
+<p>  - New songs are split into 2 lines per slide (or 1, 3 or 4). Each section stays together, and chords follow their lines.</p>
+<p>  - Pick a song theme so every song gets the same font, size and weight.</p>
+<p>  - For songs already in the library, right-click the song&#x27;s title bar › Reflow Song.</p>
+<ul>
+<li><b>Number System on the stage display:</b> a Chords object can show chord letters or the Nashville Number System (1, 4, 5, 6m…), relative to the song&#x27;s key. It also shows the key at the top.</li>
+<li><b>MultiTracks stage layouts:</b> Stage Layouts › + › &quot;MultiTracks Chords + Lyrics&quot; or &quot;MultiTracks Number System + Lyrics&quot;. Each makes a layout with big chords over lyrics, the next slide, a clock and a stage message.</li>
+<li>Planning Center song cards start at the Auto-Reflow line count and apply the song theme.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where ProPresenter song files were imported as plain presentations without their chords.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.4-build14.zip" length="4905960" type="application/octet-stream" sparkle:edSignature="KM8L1nMi0SMJEKwT6irsJwziHp1qezDqDI1H0Yp4aLubHXueqscvkU7506d6zhu0/HPo0tSJhNeBjaMd9DM2BA=="/>
+    </item>
+    <item>
       <title>Version 1.3</title>
       <pubDate>Sat, 19 Dec 2026 04:05:24 +0000</pubDate>
       <sparkle:version>13</sparkle:version>

@@ -6,6 +6,34 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.5</title>
+      <pubDate>Sat, 19 Dec 2026 04:29:11 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Volunteer View:</b> a simple screen for someone running slides with little training. Turn it on with More › Volunteer View, Screens › Volunteer View, or ⇧⌘V.</li>
+</ul>
+<p>  - The service down the left (pick the service at the top), with a green dot on the item that&#x27;s on screen.</p>
+<p>  - A big **On Screen** picture and an **Up Next** picture.</p>
+<p>  - Huge **Back** and **Next** buttons; the arrow keys and space bar work too.</p>
+<p>  - **Clear Screen**, **Logo** (when a logo is set), the Audience and Stage buttons, and a clock.</p>
+<p>  - The selected item&#x27;s slides as big tiles; tap one to put it on screen.</p>
+<p>  - Chosen macros as big colored buttons (Settings › Volunteer View).</p>
+<ul>
+<li>Editing, imports, screen setup and Settings are locked while Volunteer View is on.</li>
+<li>Volunteer View stays on when Calvary Presenter is restarted. Set a PIN in Settings › Volunteer View so it can&#x27;t be left by accident.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>None in this version.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.5-build15.zip" length="5030793" type="application/octet-stream" sparkle:edSignature="9rn1BfwrPJEQOVEHUYZv5PufZpjLdBUTck8oPNzWk+eBcJFT+Ucdct9NhmtxiFARKC2TovpnHSGhN32skQoZBA=="/>
+    </item>
+    <item>
       <title>Version 1.4</title>
       <pubDate>Sat, 19 Dec 2026 04:19:11 +0000</pubDate>
       <sparkle:version>14</sparkle:version>

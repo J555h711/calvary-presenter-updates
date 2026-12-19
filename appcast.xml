@@ -6,6 +6,32 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.7</title>
+      <pubDate>Sat, 19 Dec 2026 05:52:57 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Settings › Audio</b>, laid out like ProPresenter&#x27;s:</li>
+</ul>
+<p>  - **Main:** the output device (System Setting, or any speakers, headphones, audio interface or AirPlay device), Level in dB, and Mute.</p>
+<p>  - **Routing:** send Presentation media, the Audio Bin and Announcements each to Main or to their own device. Announcement videos can now play sound (off by default).</p>
+<p>  - **Video Input:** play a capture card&#x27;s or audio interface&#x27;s sound while Video Input is on, on Main or its own device, with its own level.</p>
+<p>  - **SDI &amp; NDI · Capture:** &quot;Send sound with NDI outputs&quot; adds Calvary Presenter&#x27;s sound to every NDI output, so the nursery and kids&#x27; rooms hear the videos and Audio Bin too. &quot;Record sound in Live › Capture&quot; puts the sound in recordings (on by default).</p>
+<ul>
+<li>The Audio Bin has a new player that can play on any output device. Changing the device keeps the song&#x27;s place. Audio devices are handled in the background, so a device that stops responding (a virtual audio driver, an interface being unplugged) can&#x27;t freeze Calvary Presenter.</li>
+<li><b>Screens › Start Capture / Stop Capture and Capture Settings…</b>, like ProPresenter&#x27;s Screens menu.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>None in this version.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.7-build18.zip" length="5277250" type="application/octet-stream" sparkle:edSignature="3Y+u3HuU3O8OScBj29zB4Kby287VwT/VdoAoUF/BxcQL7fL103emdU61lfrH5xmCrVBF3SeTkANg4GyzTWyUBQ=="/>
+    </item>
+    <item>
       <title>Version 1.6</title>
       <pubDate>Sat, 19 Dec 2026 05:23:18 +0000</pubDate>
       <sparkle:version>17</sparkle:version>

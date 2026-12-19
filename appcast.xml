@@ -6,6 +6,46 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.1</title>
+      <pubDate>Sat, 19 Dec 2026 03:12:26 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Closes the main gaps with ProPresenter, so CP can run a full service the way the team is used to.</p>
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Import ProPresenter files:</b> File › Import… (⇧⌘I) opens .probundle and .pro presentations with their slide text, text box positions, fonts, groups and background images, plus PDFs (one slide per page), images and videos. Planning Center .pro and .probundle attachments import the same way.</li>
+<li><b>Drag and drop:</b></li>
+</ul>
+<p>  - Drag files from Finder onto a library to import them, or onto the media bin.</p>
+<p>  - Drag a presentation from a library onto a playlist.</p>
+<p>  - Drag a macro onto a slide, like in ProPresenter: the macro runs every time that slide goes live, and a small macro badge appears on the slide. Right-click a slide to remove it, or use Add Macro.</p>
+<ul>
+<li><b>Slide editing in Show view:</b> right-click a slide for Cut, Copy, Paste After, Duplicate and Delete. Presentation › Duplicate Slide is ⇧⌘D. Presentations, playlists and libraries can be duplicated from their right-click menus.</li>
+<li><b>ProPresenter clear keys:</b> F1 Clear All, F2 Clear Slide, F3 Clear Media, F4 Clear Props, F5 Clear Audio, F6 Clear Message, F7 Clear Announcements, and F12 Clear to Logo. Choose the logo in Settings › General.</li>
+<li><b>Push and Zoom transitions</b> for slides and media, alongside Cut and Dissolve.</li>
+<li><b>Screen arrangements:</b></li>
+</ul>
+<p>  - **Mirror** sends the same picture to several displays (for the two front screens).</p>
+<p>  - **Grouped** spreads one wide picture across displays side by side.</p>
+<p>  - **Edge Blend** overlaps projectors with a soft edge.</p>
+<p>  - Add outputs in Screen Configuration.</p>
+<ul>
+<li><b>Alpha Key output:</b> set an audience screen&#x27;s Alpha Type to Straight or Premultiplied for a see-through background (graphics only), for capture or lower thirds.</li>
+<li><b>Chords on the stage display:</b> add a Chords object to a stage layout to show the live slide&#x27;s lyrics with chords above them. Chords come from the Planning Center chord chart when a song is imported, or can be typed in Edit view ([G]Amazing [C]grace), and they follow the song&#x27;s key when it changes.</li>
+<li>A screen&#x27;s display that isn&#x27;t plugged in now shows as &quot;(not connected)&quot; instead of a blank menu.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where deleting an object from a stage layout closed the app.</li>
+<li>Fixed an issue where cutting or deleting the first slide of a group removed the group&#x27;s name from the rest of its slides.</li>
+<li>Fixed an issue where the Window menu listed Looks, Clear Groups, Macros, Stage Layouts and Planning Center twice.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.1-build11.zip" length="4684237" type="application/octet-stream" sparkle:edSignature="JLczVis0hG+D6NGyRZAb5Ax0FVVMz8nnIn1Rqvr1lXcjamfocMD5gPRaQlhYxcY2b077g7BWGxQBWNCeHZsaDw=="/>
+    </item>
+    <item>
       <title>Version 1.0</title>
       <pubDate>Sat, 19 Dec 2026 02:29:44 +0000</pubDate>
       <sparkle:version>10</sparkle:version>

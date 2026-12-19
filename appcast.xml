@@ -6,6 +6,24 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.5.1</title>
+      <pubDate>Sat, 19 Dec 2026 04:37:06 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Move To:</b> right-click a presentation in a library › Move To › choose another library. The presentation moves there, and playlists that use it aren&#x27;t affected.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>None in this version.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.5.1-build16.zip" length="5037229" type="application/octet-stream" sparkle:edSignature="kq/I/aFg61nm4qg24ypufOzx4N3hprC0c5b5tWxgAE9r/F3vR/Z4g3S3ss4/S/OjOzkw+sbXMZDXakhLg76nAg=="/>
+    </item>
+    <item>
       <title>Version 1.5</title>
       <pubDate>Sat, 19 Dec 2026 04:29:11 +0000</pubDate>
       <sparkle:version>15</sparkle:version>

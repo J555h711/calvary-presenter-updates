@@ -6,6 +6,29 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.13</title>
+      <pubDate>Sun, 20 Dec 2026 13:42:00 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.9.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>The built-in Spotify player no longer depends on Spotify&#x27;s Web API to play.</b> Play, Pause, Next, Previous, seeking, shuffle, volume and Fade Out go straight to the player on this Mac, and what&#x27;s playing (song, artist, time, play/pause) comes from the player itself. Controls respond right away and keep working even if Spotify limits the app&#x27;s requests.</li>
+<li><b>Fade Out is smoother.</b> When Spotify is routed through Calvary Presenter (Settings › Audio › Routing), the fade happens in Calvary Presenter&#x27;s own audio, so there are no volume steps.</li>
+<li>Clicking a song in a playlist plays it and queues the rest of the playlist after it.</li>
+<li>Playlists and their songs are loaded once and kept; the refresh button next to the playlists loads them again.</li>
+<li>When Spotify does limit the app, the Spotify panel says until what time and what still works.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where Calvary Presenter used up the Spotify app&#x27;s request quota, so Spotify answered &quot;Too many requests&quot; and the controls stopped working for hours. It used to ask Spotify what was playing every few seconds and for the device list every 10 seconds, all day; now the built-in player needs no requests while it plays, and other devices are checked only every 10 seconds while music plays and once a minute otherwise.</li>
+<li>Fixed an issue where Calvary Presenter asked Spotify again sooner than Spotify allowed after a &quot;Too many requests&quot; answer, which can make Spotify&#x27;s wait longer.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.13-build35.zip" length="5908760" type="application/octet-stream" sparkle:edSignature="HvUNO8nuYWcA5QSUmdlQHGcJPgZnKMA29S8bszDgQYw6EAwB/RpL+o1KriveCfLXcecI1y7EwhVOKUMUx34qAw=="/>
+    </item>
+    <item>
       <title>Version 1.9.12</title>
       <pubDate>Sun, 20 Dec 2026 13:35:03 +0000</pubDate>
       <sparkle:version>34</sparkle:version>

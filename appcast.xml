@@ -6,6 +6,25 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.16</title>
+      <pubDate>Sun, 20 Dec 2026 17:21:56 +0000</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>1.9.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Capture&#x27;s Audio setting is now in Capture Settings.</b> The Audio row has a <b>Record Calvary Presenter&#x27;s sound</b> checkbox (the same setting as Settings › Audio). The note below it says what&#x27;s recorded: Calvary Presenter&#x27;s own sound (videos, Audio Bin) as AAC; microphones aren&#x27;t.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where recording in <b>H.265 with Alpha</b> skipped about 1 in 8 frames, so motion looked choppy (about 26 fps instead of 30). The encoder now runs in real-time mode, and a frame it isn&#x27;t ready for is written a moment later instead of being skipped.</li>
+<li>Fixed an issue where Capture Settings said &quot;Audio: Not recorded (video only)&quot; even though recordings included Calvary Presenter&#x27;s sound.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.16-build38.zip" length="6058206" type="application/octet-stream" sparkle:edSignature="8ANuuV+XmN523GfjpzDdnbCElIgXcp8dl7lsJjmwfAlGWm7qUPeSfhg1+d4Vf58Fekgj5bWYwyO/tyo68GIhDg=="/>
+    </item>
+    <item>
       <title>Version 1.9.15</title>
       <pubDate>Sun, 20 Dec 2026 14:59:32 +0000</pubDate>
       <sparkle:version>37</sparkle:version>

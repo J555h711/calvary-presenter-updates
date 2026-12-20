@@ -6,6 +6,27 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.9</title>
+      <pubDate>Sun, 20 Dec 2026 05:24:26 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.9.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Drag media onto a slide, like ProPresenter.</b> Drag an image or video from the Media Bin onto any slide to make it that slide&#x27;s media action. It plays on the media layer each time the slide goes live, and the slide shows a photo or film badge.</li>
+<li><b>Background or Foreground.</b> Right-click the slide › <b>Edit Action</b> to set <b>Behavior</b> (Background or Foreground), <b>Scaling</b> (Scale to Fit, Scale to Fill, Stretch to Fill, Scale + Blur) and, for videos, <b>Playback Behavior</b> (Stop or Loop). <b>Show in Finder</b> and <b>Remove Action</b> are there too. Background media stays on screen until other media replaces it or it&#x27;s cleared; foreground media is cleared when a slide without media goes live.</li>
+<li><b>Add Media Action</b> in the slide&#x27;s right-click menu picks media from any Media Bin playlist without dragging.</li>
+<li><b>Settings › Import</b> sets the defaults, like ProPresenter: Scaling for Foreground and Background, Image Behavior, Video Behavior and Video Playback Behavior. Out of the box, media is Background, Scale to Fit, and videos loop.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>None in this version.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.9-build31.zip" length="5870555" type="application/octet-stream" sparkle:edSignature="tVf4vHXGEA9G/5HUyYhasimkpNzghvB4aFF84BJaUYi4u8rZUb5oIi4UEYAyaFuYI65IqSr5I5Qtcqxg3Vu1AQ=="/>
+    </item>
+    <item>
       <title>Version 1.9.8</title>
       <pubDate>Sat, 19 Dec 2026 21:00:44 +0000</pubDate>
       <sparkle:version>30</sparkle:version>

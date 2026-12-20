@@ -6,6 +6,25 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.17</title>
+      <pubDate>Sun, 20 Dec 2026 17:44:34 +0000</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>1.9.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Capture audio Routing…, like ProPresenter.</b> In Live › Capture Settings, the Audio row is now a <b>Routing…</b> button. It opens ProPresenter&#x27;s popover: <b>Auto</b>, Output Channel <b>L</b> and <b>R</b>, and a row for each ProPresenter channel (Settings › Audio › Channel Count). Click a square to send that channel to L or R. A channel can go to both, and each side mixes every channel switched on. <b>Auto</b> puts odd channels on L and even channels on R. With every square off, the recording has no sound. Routing is saved with each capture preset.</li>
+<li>The &quot;Record sound in Live › Capture&quot; switch in Settings › Audio was removed; Routing… replaces it.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>None in this version.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.17-build39.zip" length="6080682" type="application/octet-stream" sparkle:edSignature="KzpioLovQTndOy6roKpHDRXPJ2H+FIBoDKOMv5pz5SafSUce8NTq4YmX4E7RBtPDkfnc7aCVyWSQIOwOsL85Cw=="/>
+    </item>
+    <item>
       <title>Version 1.9.16</title>
       <pubDate>Sun, 20 Dec 2026 17:21:56 +0000</pubDate>
       <sparkle:version>38</sparkle:version>

@@ -6,6 +6,24 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.10</title>
+      <pubDate>Sun, 20 Dec 2026 05:38:06 +0000</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.9.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li>Slides with media show ProPresenter&#x27;s media badge: two stacked squares with the picture square in front at the top-left for <b>Foreground</b>, or at the bottom-right for <b>Background</b>. Hover over it to see the media&#x27;s name and behavior.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where Amazing Grace repeated Verse 1 at the end (slides 5–6 mirrored slides 1–2) because of an extra Verse 1 in its arrangement.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.10-build32.zip" length="5874028" type="application/octet-stream" sparkle:edSignature="MKwxxGuK5tBn+v923AlAHxjixXCnizfzq+s9Oi8qvRM/uyVgDwKCI2PEqhYeg3amz15ere7GxmqhJJtDylFMAg=="/>
+    </item>
+    <item>
       <title>Version 1.9.9</title>
       <pubDate>Sun, 20 Dec 2026 05:24:26 +0000</pubDate>
       <sparkle:version>31</sparkle:version>

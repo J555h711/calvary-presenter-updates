@@ -6,6 +6,28 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.11</title>
+      <pubDate>Sun, 20 Dec 2026 06:01:51 +0000</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.9.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Rename like ProPresenter.</b> Right-click › <b>Rename</b>, or double-click a name in the list, to rename it in place. Return keeps the new name, Esc cancels, and clicking away keeps it.</li>
+</ul>
+<p>  - **Macros:** right-click › Rename in the Macros tab; right-click › Rename or double-click in the Macros window.</p>
+<p>  - **Looks:** right-click › Rename or double-click in the Looks window (right-click menu now reads Make Live, Duplicate, Rename, Delete, like Pro&#x27;s).</p>
+<p>  - **Screens:** right-click › Rename or double-click a screen in Screen Configuration (Settings › Screens › Configure Screens…), for example to change &quot;Screen&quot; to &quot;Front Screens&quot;. Right-click › Delete is there too.</p>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where right-click › Rename on a macro in the Macros tab showed a name field that couldn&#x27;t be typed in.</li>
+<li>Fixed an issue where the name at the top of the Looks, Screen Configuration and Macros windows took the cursor when the window opened, so pressing a key could rename the selected look, screen or macro by accident. It&#x27;s now a label, like ProPresenter&#x27;s; double-click it to rename.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.11-build33.zip" length="5891120" type="application/octet-stream" sparkle:edSignature="lI5SR2T2/PUzq1oIqRr42arrMlWKtM2GkGkOgPshEOubWnaN3IRI3MOvUcVq6PW8XAwSgfwyvnLDVZf4Ke16Bw=="/>
+    </item>
+    <item>
       <title>Version 1.9.10</title>
       <pubDate>Sun, 20 Dec 2026 05:38:06 +0000</pubDate>
       <sparkle:version>32</sparkle:version>

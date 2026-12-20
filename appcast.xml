@@ -6,6 +6,25 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.15</title>
+      <pubDate>Sun, 20 Dec 2026 14:59:32 +0000</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>1.9.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Capture actions, like ProPresenter.</b> Add Action › Capture › <b>Start Capture</b> (with <b>Active Settings</b> or a saved preset) or <b>Stop Capture</b>, on macros and slides. Right-click › Edit Action shows Start Capture › (Active Settings and your presets), Stop Capture with the current choice checked, <b>Capture Settings…</b> and Remove Action. A macro can start the livestream or lower-thirds recording as the service starts and stop it at the end.</li>
+<li><b>Capture presets.</b> Live › Capture Settings… now has a <b>Preset</b> menu at the top, like ProPresenter&#x27;s: No Preset, your presets (for example &quot;Live Feed&quot; and &quot;LT Capture (H.265)&quot;), <b>Save As…</b>, <b>Rename…</b> and <b>Delete</b>. A preset keeps Source, Save To, Codec and Encoding; changing a setting while a preset is chosen updates that preset.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>None in this version.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.15-build37.zip" length="6054795" type="application/octet-stream" sparkle:edSignature="w015+zIBeh6Csc6j4DWD2vE4wPILQfH8UrQd5IlnJ5NGG9koH5P+yY+Ae41OiL1nYzTnAHm5d3TYfVvSpxVwCQ=="/>
+    </item>
+    <item>
       <title>Version 1.9.14</title>
       <pubDate>Sun, 20 Dec 2026 13:59:44 +0000</pubDate>
       <sparkle:version>36</sparkle:version>

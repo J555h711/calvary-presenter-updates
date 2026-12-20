@@ -6,6 +6,35 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.14</title>
+      <pubDate>Sun, 20 Dec 2026 13:59:44 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.9.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Audio Inputs, like ProPresenter.</b> Settings › Inputs now has <b>Video Inputs</b> and <b>Audio Inputs</b> tabs. An audio input (a sound board feed, a capture card&#x27;s sound) has a Name, an <b>Audio Source</b> and a <b>Mode</b>:</li>
+</ul>
+<p>  - **Off** — off until turned on.</p>
+<p>  - **On** — always on.</p>
+<p>  - **Auto Off** — on, except while a foreground video with sound plays.</p>
+<p>  - **Auto On** — on while a linked video input is live (choose the video inputs it follows).</p>
+<p>  Inputs play through Main and fade in and out over **Input Audio Transition Duration**.</p>
+<ul>
+<li><b>Audio Input action</b> (macros and slides): Add Action › Audio Input › &quot;Input 1: Sound Board&quot;. Right-click › Edit Action shows the inputs with the current one checked; choosing it again opens ProPresenter&#x27;s editor: <b>Set Mode</b> (Off / On / Auto Off / Auto On) and <b>Set Level</b>. <b>Open Audio Inputs…</b> jumps to Settings › Inputs.</li>
+<li><b>Video Input action</b> now chooses which input, like ProPresenter: Add Action › Video Input › &quot;Input 1: Webcam&quot;. Edit Action has <b>Behavior</b> (Background, or Foreground: shown above the slide and cleared by the next slide), <b>Scaling</b> (Scale to Fit / Fill / Stretch / Scale + Blur), the inputs, and <b>Video Input Setup…</b>.</li>
+<li>Each video input has its own <b>Audio Source</b> (Settings › Inputs › Video Inputs), played while that input is live. The single &quot;Video Input sound&quot; setting in Settings › Audio moved there.</li>
+<li>The Macros window shows a warning on macros whose audio input has no source, and an <b>Edit…</b> button on Audio Input actions.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where the Video Input action could only turn the first video input on or off, with no way to choose the input, its behavior or its scaling.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.14-build36.zip" length="6026157" type="application/octet-stream" sparkle:edSignature="P335dGOEf9L7GAcNKEPtTf8qaohPONxT15jK8eRSGSocVbl0nBRNn/jh0suMRLKdbNCMgh3zeoA2FvKAg2GLBQ=="/>
+    </item>
+    <item>
       <title>Version 1.9.13</title>
       <pubDate>Sun, 20 Dec 2026 13:42:00 +0000</pubDate>
       <sparkle:version>35</sparkle:version>

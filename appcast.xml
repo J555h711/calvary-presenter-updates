@@ -6,6 +6,31 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.20</title>
+      <pubDate>Mon, 21 Dec 2026 22:03:41 +0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>1.9.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Playlist &quot;+&quot; menu, like ProPresenter.</b> Clicking &quot;+&quot; next to PLAYLIST shows these items:</li>
+</ul>
+<p>  - **New Playlist:** adds a playlist and lets you type its name right in the list.</p>
+<p>  - **New Playlist from Template:** makes a new playlist from a saved template, with its presentations in order. To save one, right-click a playlist › **Save as Template**. You can remove templates with **Delete Template**.</p>
+<p>  - **New Playlist Folder:** adds a folder to group playlists. Click it to open or close it. Right-click a playlist › **Move To** to file it, or drag a playlist onto a folder (drag it onto the PLAYLIST header to take it out). Right-click a folder for New Playlist inside it, Rename or Delete Folder. Deleting a folder keeps its playlists.</p>
+<p>  - **Planning Center Service…:** opens the Planning Center window to build a playlist from a service plan.</p>
+<ul>
+<li>Double-click a playlist or folder to rename it in place.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where deleting the last playlist left the sidebar with none. A new empty playlist now takes its place.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.20-build42.zip" length="6275140" type="application/octet-stream" sparkle:edSignature="0AT3sqsX/wfvTh6wEN6f+HvM2gIgtsXtT1bx2x/fINo3cGBHw870z8sHBM0uLP1+XQFA2zLiZ8xATl2eXgPMCQ=="/>
+    </item>
+    <item>
       <title>Version 1.9.19</title>
       <pubDate>Mon, 21 Dec 2026 03:08:40 +0000</pubDate>
       <sparkle:version>41</sparkle:version>

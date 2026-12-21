@@ -6,6 +6,22 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.26</title>
+      <pubDate>Mon, 21 Dec 2026 22:43:40 +0000</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>1.9.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Placeholders, simplified like ProPresenter.</b> A Planning Center placeholder in the Show view now just says &quot;Placeholder&quot; and has an <b>Import…</b> button. Choose a file (a ProPresenter file, PDF, image or video), pick the library it&#x27;s saved to, and it takes the placeholder&#x27;s place in the playlist.</li>
+<li><b>Drop onto a placeholder</b> from Finder (imports the file into it) or from a library (uses that presentation), in the Show view or the playlist list. A placeholder in the playlist list also has <b>Import…</b> on its right-click menu.</li>
+<li><b>Add To, like ProPresenter.</b> Right-click a presentation in a library › <b>Add To</b> and choose any playlist (playlists in folders are in submenus). It&#x27;s added to the end of that playlist. This replaces &quot;Add to Playlist&quot;, which only added to the selected playlist.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.26-build48.zip" length="6322699" type="application/octet-stream" sparkle:edSignature="RvjuEXN+esV2N0bQ641apxkf9U/49eAL04hLliATU5ufu1M5AfWfs1O7yKwRoaXRjFPFp55kf2AbJCGGGc2dCg=="/>
+    </item>
+    <item>
       <title>Version 1.9.25</title>
       <pubDate>Mon, 21 Dec 2026 22:35:46 +0000</pubDate>
       <sparkle:version>47</sparkle:version>

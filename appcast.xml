@@ -6,6 +6,20 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.27</title>
+      <pubDate>Mon, 21 Dec 2026 22:46:47 +0000</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>1.9.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li>A placeholder in the Show view now shows only its <b>Import…</b> button (the playlist list still marks it &quot;Placeholder&quot;).</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.27-build49.zip" length="6321473" type="application/octet-stream" sparkle:edSignature="7WbAOjKxPXjLrtzQzb8vMa+00/puKDWXsxL8d4TKkBlZ9kV9Su30Ko9vzvEexOtYpllzk5WgyJZ6Bz7dWs0zCQ=="/>
+    </item>
+    <item>
       <title>Version 1.9.26</title>
       <pubDate>Mon, 21 Dec 2026 22:43:40 +0000</pubDate>
       <sparkle:version>48</sparkle:version>

@@ -6,6 +6,21 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.23</title>
+      <pubDate>Mon, 21 Dec 2026 22:26:50 +0000</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>1.9.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>New Macros icon.</b> The [M] icon (on the Macros tab, macro tiles, slides with a macro, and the volunteer view) is redrawn to match ProPresenter&#x27;s: a lighter M between heavier brackets with rounded corners.</li>
+<li><b>&quot;+&quot; in the Macros panel, like ProPresenter.</b> The Edit button is replaced by a &quot;+&quot; that adds a new macro to the collection you&#x27;re viewing, with its name ready to type. Edit a macro by right-clicking it, as before.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.23-build45.zip" length="6294067" type="application/octet-stream" sparkle:edSignature="99DBpprgxqcwTPw7KAnvn/DIMaRs2neOQ6l2qCBZB2d1tWXQaXz0YsUQzrNUQ/gllPzBP0qyDWjki2UzZrRcBA=="/>
+    </item>
+    <item>
       <title>Version 1.9.22</title>
       <pubDate>Mon, 21 Dec 2026 22:18:53 +0000</pubDate>
       <sparkle:version>44</sparkle:version>

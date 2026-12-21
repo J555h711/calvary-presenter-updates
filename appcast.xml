@@ -6,6 +6,27 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.21</title>
+      <pubDate>Mon, 21 Dec 2026 22:14:10 +0000</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>1.9.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Planning Center placeholders, like ProPresenter.</b> Build service now puts every plan item in the playlist, in service order. Items already in your libraries are linked. Everything else gets a <b>placeholder</b> with the item&#x27;s name, shown dimmed and marked &quot;Placeholder&quot;.</li>
+</ul>
+<p>  - When you finish an item&#x27;s Review card, its presentation takes the placeholder&#x27;s place.</p>
+<p>  - You can also drag a presentation from a library onto a placeholder (in the playlist or in the Show grid) to fill it.</p>
+<p>  - Placeholders don&#x27;t appear in libraries or Search, and they&#x27;re removed when nothing uses them.</p>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where building a service from Planning Center created an empty playlist when none of the plan&#x27;s items were in your libraries yet.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.21-build43.zip" length="6292059" type="application/octet-stream" sparkle:edSignature="ZQSNXuupyTEmMkPct8a5aKAlxqIgc9g3TDm/uHbjAod14WPX+4db331LhfTx40TsbjaEOl2VfuY6YJK734CXCQ=="/>
+    </item>
+    <item>
       <title>Version 1.9.20</title>
       <pubDate>Mon, 21 Dec 2026 22:03:41 +0000</pubDate>
       <sparkle:version>42</sparkle:version>

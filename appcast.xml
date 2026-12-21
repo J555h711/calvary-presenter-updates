@@ -6,6 +6,21 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.25</title>
+      <pubDate>Mon, 21 Dec 2026 22:35:46 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.9.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>New macros get their own color, like ProPresenter.</b> Each new macro starts in a color that no other macro is using, picked so it looks clearly different from the colors already in your list. You can still change it with right-click › Change Color.</li>
+<li>New macros added from the Macros window are named the same way as from the Macros panel: &quot;Macro&quot;, then &quot;Macro 1&quot;, &quot;Macro 2&quot;…</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.25-build47.zip" length="6298536" type="application/octet-stream" sparkle:edSignature="UKW7EabGLVwPQJOfUGy4xL5yarsrorkYg9k+pTClO4s3AoPyMu+0D4VFepA7/+7Hy7Puv88ZEIxHlWgSLlNqAg=="/>
+    </item>
+    <item>
       <title>Version 1.9.24</title>
       <pubDate>Mon, 21 Dec 2026 22:31:33 +0000</pubDate>
       <sparkle:version>46</sparkle:version>

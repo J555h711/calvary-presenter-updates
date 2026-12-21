@@ -6,6 +6,30 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.19</title>
+      <pubDate>Mon, 21 Dec 2026 03:08:40 +0000</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>1.9.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Drag pictures and videos from Finder onto a slide</b>, like ProPresenter. The file is copied into Calvary Presenter&#x27;s media folder, so it can&#x27;t go missing if the original moves (like Pro&#x27;s Manage Media Automatically). It becomes the slide&#x27;s media action, using your Settings › Import defaults (Behavior, Scaling, video Playback).</li>
+<li><b>Screens › Disable</b>, like ProPresenter. Right-click a screen in Screen Configuration › <b>Disable</b>. A disabled screen stays in your setup, dimmed, but sends nothing until you right-click › <b>Enable</b>. Disabled screens can still be used as a Capture source.</li>
+<li><b>NDI Input Discovery</b>, like ProPresenter (Settings › Inputs › NDI Input Discovery):</li>
+</ul>
+<p>  - **Show Sources Running on the Local Machine**, **Receive Groups** and **Additional Search IPs**.</p>
+<p>  - NDI sources found on the network appear in a video input&#x27;s **Device** menu, and in the **Audio Source** menus. They use NDI&#x27;s own names: &quot;MACHINE (Source)&quot;.</p>
+<p>  - An NDI source used as a video input shows its picture like a camera does, with the Video Input action&#x27;s Scaling. Its sound goes through the input&#x27;s Channels and Routing….</p>
+<p>  - Needs NDI Tools (or the NDI runtime) installed on the Mac.</p>
+<h3>Bug fixes</h3>
+<ul>
+<li>None in this version.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.19-build41.zip" length="6214283" type="application/octet-stream" sparkle:edSignature="sdLdol5z/NCT/lInytPLcSAnp2oicZoPjJvw8oJmdUmg88QT9PBHp7Vq2Hho3Z5uBXJtJ+9VLpKI8C12gGMyAg=="/>
+    </item>
+    <item>
       <title>Version 1.9.18</title>
       <pubDate>Mon, 21 Dec 2026 00:29:25 +0000</pubDate>
       <sparkle:version>40</sparkle:version>

@@ -6,6 +6,21 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.24</title>
+      <pubDate>Mon, 21 Dec 2026 22:31:33 +0000</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>1.9.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li>New macros from the Macros panel&#x27;s &quot;+&quot; are named like ProPresenter&#x27;s: &quot;Macro&quot;, then &quot;Macro 1&quot;, &quot;Macro 2&quot;…</li>
+<li>The Macros list scrolls to show a new macro, which is added at the bottom, so you can name it right away.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.24-build46.zip" length="6295940" type="application/octet-stream" sparkle:edSignature="3Nxa12JI9oVyQTI3YvhoOVovmZo3bS7kbdtymepQ287TVpGnkafDnbnDRitvvKR474unGp3Qx6tJSwhtGZ/QAw=="/>
+    </item>
+    <item>
       <title>Version 1.9.23</title>
       <pubDate>Mon, 21 Dec 2026 22:26:50 +0000</pubDate>
       <sparkle:version>45</sparkle:version>

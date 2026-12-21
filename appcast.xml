@@ -6,6 +6,20 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.22</title>
+      <pubDate>Mon, 21 Dec 2026 22:18:53 +0000</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>1.9.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>New Stage icon.</b> The Stage icon (in the tab row with Macros and Timers, and on slides with a stage layout action) is redrawn to match ProPresenter&#x27;s: a speaker with rounded shoulders behind a wide lectern on a narrow post.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.22-build44.zip" length="6292291" type="application/octet-stream" sparkle:edSignature="G1yrWOURrb5y9x3XThlBxcysUHiA3suCxLl9ISLNt6J8KNx9jBJaBmnjHgXm0WePWKXa4w81e3/7Bww+cZz7BA=="/>
+    </item>
+    <item>
       <title>Version 1.9.21</title>
       <pubDate>Mon, 21 Dec 2026 22:14:10 +0000</pubDate>
       <sparkle:version>43</sparkle:version>

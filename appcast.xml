@@ -6,6 +6,32 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.29</title>
+      <pubDate>Tue, 22 Dec 2026 14:01:10 +0000</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>1.9.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Sermon files are sorted for you.</b> When you import a sermon .probundle (from File › Import, a placeholder or a Planning Center Review card), CP finds the verse slides, whether the reference has its own text box or is the last line of the verse. The import window lists what it found and has three switches:</li>
+</ul>
+<p>  - **Use the Scripture theme for verses** keeps the pastor&#x27;s wording and line breaks and gives every verse the same look.</p>
+<p>  - **Add a Clear Verses slide after each passage** takes the verse off the screens and leaves the background up. A blank slide already in the file is used instead of adding another.</p>
+<p>  - **Macro on the first slide** starts with the macro named &quot;Sermon&quot;, if you have one.</p>
+<ul>
+<li><b>+ Verse</b> in a sermon&#x27;s title bar adds a verse: type a reference, or paste the words yourself for another translation. It goes after the live slide or at the end of the verses, followed by a clear.</li>
+<li>Right-click a sermon&#x27;s title bar › <b>Replace with New File…</b> swaps in the pastor&#x27;s newer version. Right-click a slide › <b>Add Clear Verses After</b> adds a clear by hand.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where completely blank slides in a sermon file were left out when it was imported.</li>
+<li>Fixed an issue where typing in a text box in the Show view, such as a presentation&#x27;s notes, could change the live slide.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.29-build51.zip" length="6463507" type="application/octet-stream" sparkle:edSignature="E8J9XBrt5HKai76eDBJgiok/XHP09P9j45Q22mAgEUR0vLtCmDQZEy7bxGLTYmblH/cnLIb0ju+PSNC+u/erCw=="/>
+    </item>
+    <item>
       <title>Version 1.9.28</title>
       <pubDate>Tue, 22 Dec 2026 13:12:04 +0000</pubDate>
       <sparkle:version>50</sparkle:version>

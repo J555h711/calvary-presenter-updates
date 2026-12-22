@@ -6,6 +6,27 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.28</title>
+      <pubDate>Tue, 22 Dec 2026 13:12:04 +0000</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>1.9.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Song backgrounds belong to the playlist, not the songs.</b> A <b>Worship</b> bar now sits above the songs in a playlist, with a <b>Background</b> picker. The background you pick is used for every song in that playlist only; the songs themselves don&#x27;t change.</li>
+<li><b>Black is the default.</b> If nobody picks a background, songs show on black in their usual theme. <b>Make This the Default</b> in the picker changes the default for every playlist without a pick of its own.</li>
+<li><b>Pick the background in Planning Center.</b> Put &quot;Background: Waves&quot; on the header above the songs (in its title or a note), or add an item titled &quot;Background: Waves&quot;. The name matches a picture or video in CP&#x27;s Media Bin; a file attached there is downloaded. A pick made in CP wins over Planning Center&#x27;s.</li>
+<li>Song thumbnails show the background they&#x27;ll use. A song with its own background on a slide keeps it.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where opening a Planning Center plan a second time treated placeholders as finished items, so songs that still needed importing showed as ready.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.28-build50.zip" length="6400404" type="application/octet-stream" sparkle:edSignature="9HiTXGC/OzYbWIJeCElYcYtHW/q+RwR6LtAiqEFXRVbqqE0FB7dYnG4Ykm5C4JDxhn2bBDMsn8pu72JSDgaEBQ=="/>
+    </item>
+    <item>
       <title>Version 1.9.27</title>
       <pubDate>Mon, 21 Dec 2026 22:46:47 +0000</pubDate>
       <sparkle:version>49</sparkle:version>

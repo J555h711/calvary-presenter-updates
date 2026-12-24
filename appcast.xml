@@ -6,6 +6,37 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.35</title>
+      <pubDate>Thu, 24 Dec 2026 04:47:31 +0000</pubDate>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>1.9.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Chords or Numbers for a whole stage layout.</b> In <b>Screens › Edit Stage Layouts</b>, a layout that shows chords now has a <b>Notation</b> setting: Chords, Numbers, Numerals or Do Re Mi. It changes everything on the layout at once. To change just one object, click it and use Notation on its Text side. The window opens on the layout that&#x27;s on your stage screen.</li>
+<li><b>Every song section gets its label.</b> Songs from Planning Center now recognize sections however they&#x27;re typed (Pre Chorus, POST-CHORUS, Chorus 2 (x2), DOWN CHORUS), and a first section with no heading is named Verse 1, or Intro if the song already has a Verse 1.</li>
+<li><b>Songs you already have are fixed once,</b> the first time this version opens. A heading that was sitting in the lyrics becomes the section&#x27;s label, and a first section with no name gets one. Macros and chords stay where they are.</li>
+<li><b>Right-click a slide › Group</b> to start a section there or change its name, like ProPresenter.</li>
+<li>Pasting or editing a song&#x27;s lyrics no longer needs brackets: a line like Verse 1 or Pre Chorus labels the slides after it. A new song&#x27;s review card tells you if its lyrics don&#x27;t name any sections.</li>
+<li>The preview remembers which screen you picked, such as the stage screen.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where the stage&#x27;s side labels were black and empty for a section that had no name or wasn&#x27;t in Settings › Groups. A section like Verse 5 or Down Chorus now uses the color of Verse or Chorus.</li>
+<li>Fixed an issue where &quot;Pre Chorus&quot;, typed with a space in Planning Center, came in as a line of lyrics.</li>
+<li>Fixed an issue where sections such as Verse 5 and Bridge 2 lost their number.</li>
+<li>Fixed an issue where the preview of a stage screen with chords left off the next slide&#x27;s second line.</li>
+<li>Fixed an issue where notes and chords in Planning Center lyrics brought up a warning about web-page code.</li>
+<li>Fixed an issue where directions at the end of a line in Planning Center, such as (repeat) or (x2), came in on the slides. The stage still shows them with the chords.</li>
+<li>Fixed an issue where a song in your library with a name like God I&#x27;m Just Grateful (Live) wasn&#x27;t matched to the same song in a plan.</li>
+<li>Fixed an issue where a song with no key in the plan was set to G instead of its chart&#x27;s key.</li>
+<li>Fixed an issue where leaving the editor went to the top of the playlist instead of the presentation you were on.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.35-build57.zip" length="6848292" type="application/octet-stream" sparkle:edSignature="IBVFTWxNrPvzyQuqjnb1m8ygCHZoZaM2kZQYOoDmZ8R3ld6A5Nu6ArOnni7Af7Vlm51iPoBFpjbnCOHmhXzmCw=="/>
+    </item>
+    <item>
       <title>Version 1.9.34</title>
       <pubDate>Thu, 24 Dec 2026 03:55:45 +0000</pubDate>
       <sparkle:version>56</sparkle:version>

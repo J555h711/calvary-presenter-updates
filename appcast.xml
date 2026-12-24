@@ -6,6 +6,38 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.30</title>
+      <pubDate>Thu, 24 Dec 2026 02:34:31 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>1.9.30</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Service templates.</b> Set your service up once and reuse it every week. Right-click a playlist › <b>Save as Template…</b>, and CP works out its parts: slides that are the <b>same every week</b> (Pre-Service, Giving), the <b>worship songs</b>, the <b>sermon</b>, and anything <b>new each week</b>. Each part can have a macro, a look and a theme, and the template can have a song background.</li>
+</ul>
+<p>  - The playlist **+** menu › **New Playlist from Template** makes the week&#x27;s playlist, with a placeholder for each song, the sermon and anything new. Whatever fills a placeholder gets its macro, look and theme.</p>
+<p>  - **Planning Center** plans use the template too (choose it under the plan&#x27;s title). Songs, the sermon and items named like a part are matched for you, and parts the plan leaves out are added in their place. Anything that doesn&#x27;t match, like a one-off video, simply stays where the plan has it. A note on a plan item that says **CP: Giving** picks its part by name.</p>
+<p>  - The macro shows as a tag in each presentation&#x27;s title bar and runs with the first slide. The songs and slides in your library aren&#x27;t changed. Right-click an item › **In This Playlist** to change one week only.</p>
+<p>  - When the service itself changes, right-click the playlist › **Update Template**.</p>
+<ul>
+<li><b>Freeze.</b> The new <b>Freeze</b> button in the toolbar (or ⇧⌘F) holds the displays exactly as they are while you click slides, edit and rearrange. Video backgrounds, clocks and timers keep running. The slide you click is outlined in blue; nothing goes live and no macros or clears run until you press <b>Unfreeze</b>. The displays then stay on the same slide, with any edits you made to it. Freeze and Unfreeze are also macro actions, under Displays.</li>
+<li><b>Drag to rearrange</b> libraries, playlists, playlist folders and the items in a playlist. A line shows where it will land. Drag an item onto another playlist to add it there too.</li>
+<li>Drag the line under the playlists to give libraries and playlists more room.</li>
+<li>Settings › Groups and Settings › Slide Labels are now tables like ProPresenter&#x27;s. Groups can be removed, and renaming a group or label also renames it on the slides that use it.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where the &quot;Name&quot;, &quot;Key&quot; and &quot;Label&quot; text was repeated on every row in Settings › Groups and Slide Labels, and &quot;Key&quot; wrapped onto two lines.</li>
+<li>Fixed an issue where dragging items in a playlist didn&#x27;t move them.</li>
+<li>Fixed an issue where rearranging a playlist cleared the live slide.</li>
+<li>Fixed an issue where adding or deleting a slide above the live one could change what was on the displays.</li>
+<li>Fixed an issue where changes made to a playlist while finishing Planning Center review cards were undone by the next card.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.30-build52.zip" length="6747198" type="application/octet-stream" sparkle:edSignature="/JonuSDKd9g6yI9TWr9NJb5v8+0NdfIkoxJpCO6JponIZngWf/euL94MFeGjSqcYhFDsGLBctMWtzbPujIg2Dw=="/>
+    </item>
+    <item>
       <title>Version 1.9.29</title>
       <pubDate>Tue, 22 Dec 2026 14:01:10 +0000</pubDate>
       <sparkle:version>51</sparkle:version>

@@ -6,6 +6,29 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.36</title>
+      <pubDate>Thu, 24 Dec 2026 05:00:23 +0000</pubDate>
+      <sparkle:version>58</sparkle:version>
+      <sparkle:shortVersionString>1.9.36</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Words split for chords are whole again.</b> Charts often split a word to make room for a chord, like Pra - ise or glo-ry. Slides and the stage now show Praise and glory. The song&#x27;s chords keep the split, so each chord still sits over its own syllable.</li>
+<li><b>The stage opens a word up only when it has to.</b> If a chord is wider than the syllable under it, the word gets a hyphen there (Pra-ise) so the chords don&#x27;t run together, like in sheet music.</li>
+<li>Songs you already have are fixed once, the first time this version opens. Real hyphens, such as well-known or three-in-one, stay.</li>
+<li><b>The stage&#x27;s chords follow the slide&#x27;s words.</b> Fix a typo or move a line break on a slide, and the stage shows the same words with their chords, like ProPresenter. Before, the stage kept the words from the chart.</li>
+<li>Stage lines with chords are sized by their real width, so long lines use the space better and don&#x27;t run off the edge.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where underscores that hold a note in a chart (I__ Am) showed on slides.</li>
+<li>Fixed an issue where moving a line break on a slide made the song lose its chords the next time it was reflowed.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.36-build58.zip" length="6879176" type="application/octet-stream" sparkle:edSignature="AYmix88Rc42UdVbXzlv3qpTIdVGHZ9Z3dsK0h8Lr5zJYD15k47VdfDeJ+KAHqm6FIeiwxYodCK7/43yB2WVFBA=="/>
+    </item>
+    <item>
       <title>Version 1.9.35</title>
       <pubDate>Thu, 24 Dec 2026 04:47:31 +0000</pubDate>
       <sparkle:version>57</sparkle:version>

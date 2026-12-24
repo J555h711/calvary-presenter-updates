@@ -6,6 +6,25 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.32</title>
+      <pubDate>Thu, 24 Dec 2026 02:54:21 +0000</pubDate>
+      <sparkle:version>54</sparkle:version>
+      <sparkle:shortVersionString>1.9.32</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li>The playlist&#x27;s list highlights the presentation you&#x27;re on: the one you clicked there, or the one whose slide you clicked last. <b>Theme</b> and <b>Edit</b> use that presentation.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where clicking a presentation in a playlist&#x27;s list didn&#x27;t jump to it.</li>
+<li>Fixed an issue where timed slides, such as a pre-service loop, scrolled the view back to the live slide each time they changed.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.32-build54.zip" length="6769951" type="application/octet-stream" sparkle:edSignature="85vZcsJi0O2m8Q5TaU0Gr24JQkD01CtsFlvnFK+ZduNWTSmG5+tyVHogsKcFtsyEUCuNmhUGAGh/9txMrt9cDQ=="/>
+    </item>
+    <item>
       <title>Version 1.9.31</title>
       <pubDate>Thu, 24 Dec 2026 02:47:22 +0000</pubDate>
       <sparkle:version>53</sparkle:version>

@@ -6,6 +6,37 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.37</title>
+      <pubDate>Thu, 24 Dec 2026 10:10:02 +0000</pubDate>
+      <sparkle:version>59</sparkle:version>
+      <sparkle:shortVersionString>1.9.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Add Song: songs go straight into Calvary Presenter,</b> without putting them in Planning Center first. Open it with <b>File › Add Song…</b> (⇧⌘A), the <b>Add</b> button above a library&#x27;s or playlist&#x27;s list, the <b>+</b> at the bottom of Show, or Search.</li>
+<li><b>SongSelect and MultiTracks open inside the window,</b> already searching for the song. Sign in once with the church&#x27;s account. Whatever you download there comes right in: lyrics, sections, authors, CCLI number, and the chords when the file has them. On a MultiTracks song, <b>ProPresenter File</b> and <b>PDF Chart</b> take you to its downloads.</li>
+<li><b>Paste lyrics or a chord chart, or drop in a file.</b> It reads plain lyrics, SongSelect and ChordPro files, charts with the chords typed above the words, Word documents, PDF charts, a picture of a chart, and ProPresenter files.</li>
+<li><b>Your church&#x27;s Planning Center songs, without a plan.</b> Search the whole song list and pick one.</li>
+<li><b>See the slides before you add them.</b> Fix a word, change the key or the lines per slide, and the slides update as you go. Switch the preview to <b>Stage</b> to check the chords.</li>
+<li><b>A song&#x27;s Import… box opens Add Song</b> with its title filled in, and the song takes its place in the playlist. So does a song you add with the same name as one that&#x27;s still waiting for its import.</li>
+<li>Lyrics that don&#x27;t name their sections get a <b>Name Them</b> button. It writes a guess at the verses, chorus and bridge into the lyrics, where you can change it.</li>
+<li><b>File › Import</b> and files dropped on a library can be lyrics and charts too. A PDF that&#x27;s a chord chart becomes a song with its lyrics and chords; turn that off in the import window to get pictures of its pages.</li>
+<li><b>New Presentation</b> starts on the library you&#x27;re in, takes chords in a song&#x27;s lyrics, and shows the presentation when it&#x27;s made.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where a row of number chords in a Planning Center chart (1   4   6m) could come in as a line of lyrics.</li>
+<li>Fixed an issue where a chord typed one letter late in a chart showed inside the word on the stage instead of at its start.</li>
+<li>Fixed an issue where chords such as D(add4), A2(no3) and C6/9 in a chart weren&#x27;t recognized.</li>
+<li>Fixed an issue where long lines with chords were cut off in small stage previews.</li>
+<li>Fixed an issue where clicking a slide in Show moved the other slides, so a quick second click could land on the wrong one. The slides stay put when you click; the arrow keys still bring the next slide into view.</li>
+<li>Fixed an issue where New Presentation offered to add to a playlist while a library was open, but didn&#x27;t.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.37-build59.zip" length="7220269" type="application/octet-stream" sparkle:edSignature="PQoW3IY6664ANvVMFOPPVFPaCW80ypaK71ocjP4IYGl3/A8DRb9PXGUnV82j+iTAksWRXDFBZlGNZWO1vhQ/Bw=="/>
+    </item>
+    <item>
       <title>Version 1.9.36</title>
       <pubDate>Thu, 24 Dec 2026 05:00:23 +0000</pubDate>
       <sparkle:version>58</sparkle:version>

@@ -6,6 +6,29 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.34</title>
+      <pubDate>Thu, 24 Dec 2026 03:55:45 +0000</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>1.9.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Macros don&#x27;t run again on every loop.</b> A macro on a timed slide runs when you go to that slide, or the first time the loop gets to it. To run it on every pass, right-click the slide › <b>Edit Action</b> and turn on <b>Always Retrigger</b>.</li>
+<li><b>Always Retrigger for playlists,</b> like ProPresenter. A macro that plays an audio, media or Spotify playlist leaves it alone if it&#x27;s already playing. To start the playlist over each time, right-click the macro › <b>Edit Action</b> and turn it on.</li>
+<li><b>Edit Action on slides.</b> Right-click a slide to change its macro or any other action, like ProPresenter, without removing it and adding it again.</li>
+<li><b>ProPresenter&#x27;s slide timing comes over.</b> Importing a presentation, or downloading one from Planning Center, sets its Slide Show time, so a pre-service loop is ready to run. The import window shows the time it found, and says if some slides have their own times, which Calvary Presenter doesn&#x27;t use.</li>
+<li><b>Slide Show › Custom…</b> sets any time, like ProPresenter.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where a timed presentation ran its first slide&#x27;s macro again each time it looped.</li>
+<li>Fixed an issue where the tabs under the preview moved when a loop started or stopped, so a click could land on the wrong macro.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.34-build56.zip" length="6810330" type="application/octet-stream" sparkle:edSignature="MpGShm6N+QGIasNzD4a4kF4mYzNMSXdoOol4fJGAXhHtGyQ4IiIVuRYnjkacu8ZY8ZWsU+YDHR/kpnzRNGH8Cg=="/>
+    </item>
+    <item>
       <title>Version 1.9.33</title>
       <pubDate>Thu, 24 Dec 2026 03:08:00 +0000</pubDate>
       <sparkle:version>55</sparkle:version>

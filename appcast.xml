@@ -6,6 +6,29 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.31</title>
+      <pubDate>Thu, 24 Dec 2026 02:47:22 +0000</pubDate>
+      <sparkle:version>53</sparkle:version>
+      <sparkle:shortVersionString>1.9.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>A song&#x27;s background is on its first slide only,</b> like a media action in ProPresenter. It goes up with that slide and stays up until other media replaces it or media is cleared. The first slide shows the background and a media badge; the rest of the song shows the checkerboard.</li>
+<li>The next song keeps the same background running, so a video loop doesn&#x27;t start over between songs. If media was cleared, the next song&#x27;s first slide brings the background back.</li>
+<li>A placeholder is now one dotted <b>Import…</b> box the size of a slide, in the spot where its first slide will go. Click it to choose a file, or drop one anywhere in its row.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where every slide in a song looked like it had its own background.</li>
+<li>Fixed an issue where starting a song partway through, or going to its next slide after a clear, put the background up.</li>
+<li>Fixed an issue where a macro with a Clear action took down the background, or the slide, it was attached to.</li>
+<li>Fixed an issue where some songs from Planning Center began with slides made from the chart&#x27;s header (artist, key, copyright).</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.31-build53.zip" length="6758229" type="application/octet-stream" sparkle:edSignature="IW+8W0nf9ygRWHSSwyuUixVcxnElCIWnN5xlyGOtAv4OUHnBMIDosTTx5bBTNcXzW1+DvwmzBYQDXKIx5hsMDQ=="/>
+    </item>
+    <item>
       <title>Version 1.9.30</title>
       <pubDate>Thu, 24 Dec 2026 02:34:31 +0000</pubDate>
       <sparkle:version>52</sparkle:version>

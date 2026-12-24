@@ -6,6 +6,27 @@
     <description>Updates for Calvary Presenter</description>
     <language>en</language>
     <item>
+      <title>Version 1.9.33</title>
+      <pubDate>Thu, 24 Dec 2026 03:08:00 +0000</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>1.9.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>What&#x27;s new</h3>
+<ul>
+<li><b>Timed slides show their progress.</b> While a loop runs, the panel under the preview has ProPresenter&#x27;s red <b>Advance</b> tag: a ring that fills until the next slide, which slide it&#x27;s on, and the seconds left. The name of the picture on screen shows above it, or its presentation&#x27;s name if the picture has none.</li>
+<li>Timed presentations sent to the announcements layer have their own countdown and keep looping while you run songs.</li>
+</ul>
+<h3>Bug fixes</h3>
+<ul>
+<li>Fixed an issue where choosing a time for a presentation that was already live didn&#x27;t start until you clicked another slide.</li>
+<li>Fixed an issue where timed slides on the announcements layer stopped after the first one.</li>
+<li>Fixed an issue where an open menu could hold up a loop.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://raw.githubusercontent.com/J555h711/calvary-presenter-updates/main/releases/Calvary-Presenter-1.9.33-build55.zip" length="6788147" type="application/octet-stream" sparkle:edSignature="JhvohlJlxAQ2Bao6l7cJVwpr076VzEsVRGRBhalufglhkER9nox624pO3WvO81lObUXAQcvsYAMV2bBGWCQvBw=="/>
+    </item>
+    <item>
       <title>Version 1.9.32</title>
       <pubDate>Thu, 24 Dec 2026 02:54:21 +0000</pubDate>
       <sparkle:version>54</sparkle:version>
